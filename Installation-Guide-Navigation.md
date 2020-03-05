@@ -1,5 +1,3 @@
-Welcome to the MataElang-Platform wiki!
-
 ## Mata Elang Platform v1.0
 
 Installation Step :
