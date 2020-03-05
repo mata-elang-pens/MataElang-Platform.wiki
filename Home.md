@@ -1,7 +1,6 @@
 Welcome to the MataElang-Platform wiki!
 
 ## Mata Elang Platform v1.0
------------------------------------------------------------------
 
 Installation Step :
 1. [MataElang-Sensor](https://github.com/mata-elang-pens/MataElang-Platform/wiki/1.-Mata-Elang-Sensor-Installation)
