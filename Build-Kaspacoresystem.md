@@ -11,11 +11,16 @@
  
 4. Also change the MongoDB IP from 127.0.0.1 to your IP in `src/main/scala/me/mamotis/kaspacore/jobs/DataStream.scala`.
  
-5. Run these command from KaspaCoreSystem directory:
+5. Run these command from the KaspaCoreSystem directory:
    ```
    $ sbt assembly
    ```
 
-6. Copy `target/scala-2.11/KaspaCore-assembly-0.1.jar` file to the defense center server.
+6. Copy the `target/scala-2.11/KaspaCore-assembly-0.1.jar` file to the defense center server.
+
+7. Run the application on Apache Spark with this example command : 
+```
+spark-submit --master spark://SPARK_MASTER_HOST:SPARK_MASTER_PORT --class me.mamotis.kaspacore.jobs.DataStream --total-executor-cores 4 --conf spark.submit.deployMode=client --conf spark.executor.cores=1 --conf spark.executor.memory=4g file:///opt/KaspaCore-assembly-0.1.jar
+```
 
 [Back](https://github.com/mata-elang-pens/MataElang-Platform/wiki)
